@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">SalvaTask</string>
+    
+    <!-- Tela de Login -->
+    <string name="login_title">Entrar</string>
+    <string name="login_subtitle">Por favor, faça login para continuar.</string>
+    <string name="email">Email</string>
+    <string name="password">Senha</string>
+    <string name="remember_me">Lembrar-me na próxima vez</string>
+    <string name="sign_in">Entrar</string>
+    <string name="dont_have_account">Não tem uma conta? Registrar</string>
+    
+    <!-- Tela de Registro -->
+    <string name="register_title">Registrar</string>
+    <string name="register_subtitle">Por favor, registre-se para fazer login.</string>
+    <string name="confirm_password">Confirmar Senha</string>
+    <string name="sign_up">Registrar</string>
+    <string name="already_have_account">Já tem uma conta? Entrar</string>
+    
+    <!-- Navegação -->
+    <string name="home">Início</string>
+    <string name="tasks">Tarefas</string>
+    <string name="inbox">Caixa de Entrada</string>
+    <string name="profile">Perfil</string>
+    
+    <!-- Homepage -->
+    <string name="homepage">Página Inicial</string>
+    <string name="todays_progress_summary">Resumo do progresso de hoje</string>
+    <string name="progress">Progresso</string>
+    <string name="todays_task">Tarefas de Hoje</string>
+    <string name="see_all">Ver Todas</string>
+    <string name="add_task">Adicionar Tarefa</string>
+    
+    <!-- Tarefas -->
+    <string name="upcoming_tasks">Tarefas Futuras</string>
+    <string name="today">Hoje</string>
+    
+    <!-- Inbox -->
+    <string name="search">Pesquisar...</string>
+    
+    <!-- Perfil -->
+    <string name="edit_profile">Editar Perfil</string>
+    <string name="change_password">Alterar Senha</string>
+    <string name="use_biometric">Usar Biometria</string>
+    <string name="email_notifications">Notificações por Email</string>
+    <string name="settings">Configurações</string>
+    <string name="logout">Sair</string>
+    <string name="save_changes">Salvar Alterações</string>
+    
+    <!-- Criar Tarefa -->
+    <string name="create_new_task">Criar Nova Tarefa</string>
+    <string name="task_name">Nome da Tarefa</string>
+    <string name="category">Categoria</string>
+    <string name="design">Design</string>
+    <string name="development">Desenvolvimento</string>
+    <string name="research">Pesquisa</string>
+    <string name="description">Descrição</string>
+    <string name="create_task">Criar Tarefa</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta de Cores do Projeto -->
+    <color name="background_main">#F7F9FC</color>
+    <color name="card_white">#FFFFFF</color>
+    <color name="accent_primary">#7FB3FF</color>
+    <color name="accent_secondary">#A5D8C1</color>
+    <color name="text_primary">#2E3A45</color>
+    <color name="text_secondary">#6C7A89</color>
+    <color name="border_divider">#E3E8EF</color>
+    <color name="switch_inactive">#B0BEC5</color>
+    
+    <!-- Cores auxiliares -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Cores do gradiente do logo -->
+    <color name="gradient_purple">#8B5CF6</color>
+    <color name="gradient_purple_dark">#7C3AED</color>
+    <color name="gradient_cyan">#06B6D4</color>
+    <color name="gradient_cyan_dark">#0891B2</color>
+    
+    <!-- Cor de fundo para logo -->
+    <color name="logo_background">#E3F2FD</color>
+    
+    <!-- Cor de fundo para telas de login/registro -->
+    <color name="background_login">#D5E8F5</color>
+</resources>

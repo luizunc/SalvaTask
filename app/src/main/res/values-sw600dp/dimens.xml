@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tablets pequenos (600dp) -->
+    <dimen name="spacing_large">32dp</dimen>
+    <dimen name="spacing_xlarge">48dp</dimen>
+    <dimen name="padding_large">32dp</dimen>
+    <dimen name="padding_xlarge">48dp</dimen>
+    <dimen name="text_size_display">36sp</dimen>
+    <dimen name="text_size_headline">28sp</dimen>
+    <dimen name="max_content_width">600dp</dimen>
+    <dimen name="max_card_width">550dp</dimen>
+</resources>
+

@@ -1,0 +1,112 @@
+# ============================================
+# Arquivos de Build
+# ============================================
+*.iml
+.gradle/
+build/
+*/build/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# ============================================
+# Arquivos Locais e Configurações
+# ============================================
+local.properties
+*.keystore
+*.jks
+*.key
+*.p12
+*.pfx
+
+# ============================================
+# Android Studio / IDE
+# ============================================
+.idea/
+*.ipr
+*.iws
+.idea_modules/
+.idea/caches/
+.idea/libraries/
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/gradle.xml
+.idea/misc.xml
+.idea/modules.xml
+.idea/vcs.xml
+.idea/runConfigurations.xml
+.idea/shelf/
+.idea/coverage/
+
+# ============================================
+# Gradle (manter apenas arquivos essenciais)
+# ============================================
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+!gradle/libs.versions.toml
+
+# ============================================
+# Sistema Operacional
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# ============================================
+# Logs e Arquivos Temporários
+# ============================================
+*.log
+*.logcat
+*.tmp
+*.temp
+captures/
+*.hprof
+
+# ============================================
+# Arquivos de Teste e Coverage
+# ============================================
+.nyc_output/
+coverage/
+*.coverage
+*.lcov
+
+# ============================================
+# Arquivos de Release e Signing
+# ============================================
+app/release/
+app/debug/
+release/
+debug/
+
+# ============================================
+# Arquivos de Backup
+# ============================================
+*.bak
+*.backup
+
+# ============================================
+# Arquivos Específicos do Android
+# ============================================
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+bin/
+gen/
+out/
+proguard/
